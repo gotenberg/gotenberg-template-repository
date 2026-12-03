@@ -5,7 +5,7 @@ module github.com/gotenberg/gotenberg-template-repository
 go 1.27.4
 
 require (
-	github.com/gotenberg/gotenberg/v9 v9.11.1
+	github.com/gotenberg/gotenberg/v9 v9.12.0
 	github.com/spf13/pflag v1.1.0
 	go.uber.org/multierr v1.11.0
 )
