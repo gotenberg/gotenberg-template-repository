@@ -5,7 +5,7 @@ module github.com/gotenberg/gotenberg-template-repository
 go 1.27.5
 
 require (
-	github.com/gotenberg/gotenberg/v9 v9.18.1
+	github.com/gotenberg/gotenberg/v9 v9.19.0
 	github.com/spf13/pflag v1.1.0
 	go.uber.org/multierr v1.11.0
 )
@@ -40,7 +40,7 @@ require (
 	github.com/gomarkdown/markdown v0.0.0-20261222115555-435843dd7e31 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/gorilla/css v1.0.1 // indirect
-	github.com/gotenberg/litho v0.0.35 // indirect
+	github.com/gotenberg/litho v0.0.36 // indirect
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.35.0 // indirect
 	github.com/hashicorp/go-cleanhttp v0.5.2 // indirect
 	github.com/hashicorp/go-retryablehttp v0.7.8 // indirect
